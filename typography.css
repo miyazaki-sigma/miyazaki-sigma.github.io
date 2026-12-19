@@ -1,0 +1,100 @@
+@import url("https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&display=swap");
+
+/* Shared type rules for every page and both design modes. */
+:root {
+  --sigma-font-family: "BIZ UDPGothic", "Hiragino Sans", "Hiragino Kaku Gothic ProN", Meiryo, system-ui, sans-serif;
+  --font-family-sans: var(--sigma-font-family);
+  --sigma-text: 1.0625rem;
+  --sigma-small: .9375rem;
+  --sigma-heading-3: 1.1875rem;
+  --sigma-heading-2: clamp(1.25rem, .5vw + 1.125rem, 1.375rem);
+  --sigma-heading-1: clamp(1.5rem, .75vw + 1.25rem, 1.625rem);
+  --sigma-weight-regular: 400;
+  --sigma-weight-strong: 700;
+  --sigma-line-body: 1.9;
+  --sigma-line-heading: 1.6;
+  --sigma-paragraph-gap: 1.1em;
+}
+
+body {
+  font-family: var(--sigma-font-family);
+  font-size: var(--sigma-text);
+  font-weight: var(--sigma-weight-regular);
+  line-height: var(--sigma-line-body);
+  letter-spacing: normal;
+}
+
+button, input, textarea, select, .dads-button, .button {
+  font: inherit;
+  font-size: var(--sigma-text);
+  font-weight: var(--sigma-weight-regular);
+  line-height: 1.75;
+  letter-spacing: normal;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: inherit;
+  font-weight: var(--sigma-weight-strong);
+  line-height: var(--sigma-line-heading);
+  letter-spacing: normal;
+}
+h1 { font-size: var(--sigma-heading-1); }
+h2 { font-size: var(--sigma-heading-2); }
+h3, h4, h5, h6 { font-size: var(--sigma-heading-3); }
+
+strong, b, dt, summary, .department-history caption {
+  font-weight: var(--sigma-weight-strong);
+}
+small, time, .note, .tag, .eyebrow, .preview, .preview button,
+.campus-picture > p, .photo-slot figcaption, .photo-caption > span,
+.footer-bottom, .footer-bottom button, .archive-source, .archive-section cite,
+.song-credits, .network-status, .network-error {
+  font-size: var(--sigma-small);
+  line-height: 1.8;
+  letter-spacing: normal;
+}
+.eyebrow, .tag, .label, .preview b, .network-status {
+  font-weight: var(--sigma-weight-regular);
+}
+.text-link, .welcome-links, header nav, .related-links a, .network-local-nav,
+.network-footer-links, .network-lead, .department-history {
+  font-size: var(--sigma-text);
+  font-weight: var(--sigma-weight-regular);
+  line-height: var(--sigma-line-body);
+}
+.lead, .archive-lead { font: inherit; }
+
+/* The symbol is a logo; Japanese brand text follows the shared type scale. */
+.brand .symbol { font-family: Georgia, serif; font-size: 2.25rem; line-height: 1; }
+.brand small, .brand em { font-size: var(--sigma-small); font-weight: var(--sigma-weight-regular); letter-spacing: normal; }
+.brand em, cite { font-style: normal; }
+.brand strong { font-size: var(--sigma-heading-1); line-height: var(--sigma-line-heading); }
+
+.audience-links strong, .photo-caption strong, .song-score figcaption {
+  font-family: inherit;
+  font-size: var(--sigma-heading-3);
+  font-weight: var(--sigma-weight-strong);
+  letter-spacing: normal;
+}
+.date, .publication-year {
+  font-family: inherit;
+  font-size: var(--sigma-heading-2);
+  font-weight: var(--sigma-weight-regular);
+  font-variant-numeric: tabular-nums;
+  line-height: var(--sigma-line-heading);
+}
+.date span, .publication-year span {
+  font-family: inherit;
+  font-size: var(--sigma-small);
+  font-weight: var(--sigma-weight-regular);
+  letter-spacing: normal;
+}
+.connection-grid .number, .archive-timeline .archive-year {
+  font-family: inherit;
+  font-size: var(--sigma-text);
+  color: inherit;
+}
+.page-content p, .archive-section p, .greeting-reading #greeting-body p {
+  line-height: var(--sigma-line-body);
+  margin-block: 0 var(--sigma-paragraph-gap);
+}

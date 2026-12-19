@@ -1,0 +1,63 @@
+/* Everyday alumni homepage: restrained spacing and practical information first. */
+:root{--ink:#263e57;--teal:#356051;--muted:#53616a;--line:#d8dfe3;--pale:#f5f7f8}
+body{background:#fff;color:#293d4c}.preview{padding:4px 5%;min-height:28px;background:#f2f4f5;color:#5a646a}header{max-width:1120px;margin:auto;padding:18px 22px 14px;flex-wrap:wrap;gap:14px;border:0;border-bottom:3px solid #45677e;background:#fff}.brand{gap:12px}header nav{gap:16px;flex-wrap:wrap}header nav a{padding:5px 0}.nav-contact{border:0;background:none}.section{max-width:1120px;padding:32px 24px}.eyebrow{color:#66796f}.alumni-welcome{max-width:1120px;margin:auto;padding:24px 24px 18px}.welcome-layout{display:grid;grid-template-columns:1.1fr 1fr;align-items:start;gap:28px}.campus-crop{aspect-ratio:2;position:relative;overflow:hidden;background:#eef3f4}.campus-crop img{display:block;position:static;width:100%;height:auto;aspect-ratio:2;object-fit:cover;object-position:50% 46%}.campus-picture>p{color:#64716e;margin:7px 0}.campus-picture>p a{margin-left:8px;text-decoration:underline}.welcome-text h1{margin:0 0 12px}.welcome-text h2{margin:0 0 8px}.welcome-text p{margin:8px 0}.welcome-links{display:flex;flex-wrap:wrap;gap:6px}.welcome-links a{color:#245a7b;text-decoration:underline}.news{display:block;border-top:0;padding-top:12px;padding-bottom:24px}.news .section-title{display:flex;flex-wrap:wrap;align-items:center;gap:10px 20px;border-bottom:2px solid #738b9a;padding-bottom:6px}.news .section-title h2{margin:0}.news .section-title>p{display:none}.news .section-title .text-link{margin:0 0 0 auto;padding:3px;border:0}.news-list>a{padding:11px 2px;display:grid;grid-template-columns:200px 1fr;gap:0 18px;border-color:#e2e6e9}.news-list>a:first-child{border-top:0}.news-list h3{margin:0}.news-list small{grid-column:2}.audience-links{max-width:1072px;margin:0 auto 16px;border:1px solid #d5dfe4;border-radius:0;background:#f7f9fa}.audience-links a{padding:14px 18px}.audience-links small{display:none}.audience-links strong{margin:0 0 4px}.about{background:#fff;border-top:1px solid #d9dfe3;border-bottom:1px solid #d9dfe3;gap:34px}.section-heading{margin-bottom:18px}.event{padding:20px;background:#f5f7f8;border:1px solid #d8e0e5;border-top:2px solid #8298a8;border-radius:0}.event .date{margin:12px 0}.connection{background:#f4f7f5}.connection-grid{margin-top:20px;gap:22px}.connection-grid article{padding-top:14px}.feature-grid{gap:16px;margin:18px 0}.feature-link,.feature-grid article{padding:16px;background:#f6f8f9;border:1px solid #dde3e7;border-radius:0}.feature-link h3{margin-top:0}.button{padding:10px 18px;border-radius:2px}.membership-section{background:#f5f7fa;border:1px solid #dce3e8}.photo-editorial{padding-top:28px;padding-bottom:28px}.editorial-heading{display:block;margin-bottom:18px}.editorial-heading h2{margin:8px 0}.editorial-heading p{margin:0}.photo-triptych{gap:18px}.photo-placeholder,.hero-photo .photo-placeholder{aspect-ratio:1.8;border-radius:0}.photo-placeholder::before,.photo-placeholder::after,.frame-mark{display:none}.photo-caption{margin:0;padding:22px;gap:4px}.photo-caption small{display:none}.memory-photo-pair{gap:18px;margin-top:20px}.memory-photo-pair .photo-placeholder{aspect-ratio:2}.memory-photo-pair .photo-caption,.photo-triptych .photo-caption{margin:0}.photo-triptych .photo-placeholder{aspect-ratio:1.8}.archive-card{padding:20px;background:#f5f8f4;border:1px solid #d6e0d2}.archive-card h2{margin:8px 0}.song-section{background:#f7f8f6;border-top:1px solid #d6ddd3}.song-lyrics{margin:20px 0;gap:24px}.song-lyrics article{padding-top:8px}.song-lyrics h3{margin:5px 0}.song-score{padding:18px;margin-top:20px;background:#eef1eb}.resource-section{gap:28px}.publication{padding:20px}.publication-year{min-height:120px;padding:20px}.page-heading{padding-top:24px;padding-bottom:18px;background:#f5f7f8}.page-heading h1{margin:8px 0}.page-content{padding-top:20px}.page-content h2{margin-top:28px}.notice{padding:16px 20px;margin:20px 0;background:#f8f7f1}.notice h2{margin:0 0 8px}.draft-panel{padding:22px}.archive-intro{background:#f5f7f8}.archive-section{padding-top:28px;padding-bottom:28px}.contact{padding-top:30px;padding-bottom:30px}footer{padding:28px 6% 18px;background:#edf2f4;color:#344b59}.footer-bottom{margin-top:20px;padding-top:14px}.footer-main>div{gap:18px}
+@media(max-width:1100px){header{margin:0 4%;padding-left:0;padding-right:0}.audience-links{margin-left:24px;margin-right:24px}.welcome-layout{gap:22px}.news-list>a{grid-template-columns:185px 1fr}}
+@media(max-width:850px){header{padding-top:14px;padding-bottom:12px}.welcome-layout{grid-template-columns:1fr;gap:14px}.alumni-welcome{padding:18px 6% 12px}.campus-crop{aspect-ratio:2}.section{padding:26px 6%}.news{padding-top:8px}.audience-links{margin-left:6%;margin-right:6%}.news-list>a{display:block}.news-list h3{margin-top:3px}.photo-triptych{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.photo-caption{padding:14px}.memory-photo-pair{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.audience-links{grid-template-columns:repeat(2,minmax(0,1fr))}.audience-links a{display:block;padding:12px}.audience-links a:nth-child(2){border-top:0;border-left:1px solid #d5dfe4}.audience-links a:nth-child(3){border-top:1px solid #d5dfe4}.audience-links a:nth-child(4){border-left:1px solid #d5dfe4}.photo-triptych{grid-template-columns:1fr}.photo-triptych .photo-placeholder{aspect-ratio:2.5}.memory-photo-pair{grid-template-columns:1fr}.memory-photo-pair .photo-placeholder{aspect-ratio:2.5}.memory-photo-pair .photo-caption{margin:0}.hero-actions{margin:0}}
+
+/* Keep dates, labels and article numbers in the site typeface. */
+
+.site-map-links {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr));
+  gap: 4px 24px;
+  padding-inline-start: 1.25rem;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  :is(header nav a, .audience-links a, .feature-link, .text-link, .button) {
+    transition: color 160ms ease-out, background-color 160ms ease-out, border-color 160ms ease-out;
+  }
+
+  .button {
+    transition-property: color, background-color, border-color, transform;
+  }
+
+  .button:active {
+    transform: translateY(1px);
+  }
+}
+
+/* Keep the information policy and the existing Facebook easy to find. */
+.welcome-text h2 {
+  margin: 18px 0 8px;
+}
+.welcome-text .facebook-entry { margin-block: 8px 16px; }
+.welcome-text .facebook-entry a { min-height: 44px; }
+.footer-main > div { flex-wrap: wrap; }
+
+/* Approved greeting within the existing news and reading layouts. */
+.news-greeting{display:grid;grid-template-columns:200px minmax(0,1fr);gap:0 18px;padding:24px 2px;border-bottom:1px solid #d8e0e5}
+.news-greeting h3{margin:0 0 12px}
+.greeting-intro p{margin:0 0 12px}
+.news-greeting .text-link{min-height:44px;display:inline-flex;align-items:center}
+.greeting-reading{max-width:48rem}
+.greeting-reading #greeting-body p{margin:0 0 1.35em;overflow-wrap:anywhere}
+.greeting-date{margin:16px 0 0}
+.greeting-navigation{display:flex;flex-wrap:wrap;gap:12px 28px;margin-top:32px;padding-top:20px;border-top:1px solid #d8e0e5}
+.greeting-navigation a{min-height:44px;display:inline-flex;align-items:center}
+@media(max-width:850px){.news-greeting{display:block}.news-greeting-date{margin-bottom:8px}}
+
+/* Official links and academic names use the existing text and table palette. */
+.related-links{max-width:44rem;min-width:0}
+.related-links h2{margin:0 0 12px}
+.related-links ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 28px;padding-left:1.25em;margin:0}
+.related-links li:nth-child(4){grid-column:1/-1}
+.related-links a{text-decoration:underline;text-underline-offset:.2em;overflow-wrap:anywhere}
+.about-copy p .text-link{display:inline;padding:0;border:0;text-decoration:underline;text-underline-offset:.2em}
+.department-history{border-collapse:collapse;width:100%;table-layout:fixed;margin:24px 0}
+.department-history caption{text-align:left;padding-bottom:12px}
+.department-history th,.department-history td{text-align:left;vertical-align:top;padding:14px 16px;border:1px solid #bdcbd4;overflow-wrap:anywhere}
+.department-history thead{background:#edf2f5}
+.department-history th:first-child{width:38%}
+@media(max-width:850px){.related-links ul{grid-template-columns:1fr}.related-links li:nth-child(4){grid-column:auto}.department-history th,.department-history td{padding:12px 10px}}

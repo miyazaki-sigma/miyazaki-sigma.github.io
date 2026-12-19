@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /api/
+Disallow: /view/
+Disallow: /office-preview/
+Disallow: /docs/
+Disallow: /content/
+
+Sitemap: https://miyazaki-sigma.github.io/sitemap.xml

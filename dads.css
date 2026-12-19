@@ -1,0 +1,182 @@
+/* DADS components with the alumni site's navy palette and BIZ UDPGothic. */
+:root {
+  --font-family-sans: var(--sigma-font-family);
+  --color-key-50: #f0f5fa;
+  --color-key-100: #e4edf5;
+  --color-key-200: #d6e7f3;
+  --color-key-300: #bbd7eb;
+  --color-key-900: #244b6a;
+  --color-key-1000: #193954;
+  --color-key-1200: #112a3e;
+  --color-neutral-white: #fff;
+  --color-neutral-black: #000;
+  --color-neutral-solid-gray-50: #f2f2f2;
+  --color-neutral-solid-gray-300: #949494;
+  --color-primitive-blue-900: #235e8d;
+  --color-primitive-blue-1000: #164b75;
+  --color-primitive-magenta-900: #694172;
+  --color-primitive-orange-800: #804116;
+  --color-primitive-yellow-300: #ffd43d;
+  --dads-border: #687f91;
+  --dads-surface: #f2f6fa;
+  --dads-text: #253746;
+}
+
+body {
+  color: var(--dads-text);
+}
+
+header {
+  gap: 12px 32px;
+}
+
+#menu {
+  min-width: 44px;
+  min-height: 44px;
+}
+
+header nav {
+  gap: 4px 16px;
+}
+
+header nav a {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  padding: 4px;
+}
+
+header nav .nav-contact {
+  padding-inline: 12px;
+  border-color: var(--color-key-900);
+  border-radius: 6px;
+}
+
+.section {
+  padding-block: clamp(24px, 5vw, 48px);
+}
+
+.alumni-welcome,
+.page-heading,
+.archive-intro {
+  background: var(--dads-surface);
+}
+
+.alumni-welcome {
+  padding-block: clamp(24px, 5vw, 48px);
+}
+
+.welcome-layout {
+  align-items: center;
+  gap: clamp(16px, 4vw, 40px);
+}
+
+.page-content,
+.archive-section {
+  max-width: 56rem;
+}
+
+.event,
+.archive-card,
+.feature-grid article,
+.feature-link,
+.publication,
+.org-node {
+  border: 1px solid var(--dads-border);
+  border-radius: 8px;
+}
+
+.feature-link h3,
+.publication h3,
+.news-list a h3,
+.audience-links a strong {
+  color: var(--color-primitive-blue-1000);
+  text-decoration: underline;
+  text-underline-offset: .18em;
+}
+
+.dads-link.text-link {
+  border-bottom: 0;
+}
+
+.draft-panel :is(input, select, textarea) {
+  min-height: 48px;
+  border-color: var(--dads-border);
+  border-radius: 8px;
+}
+
+.dads-site-map {
+  display: block;
+  max-width: 1090px;
+  margin: 24px auto 0;
+  padding-top: 20px;
+  border-top: 1px solid var(--dads-border);
+}
+
+.dads-site-map h2 {
+  margin: 0;
+}
+
+.dads-site-map .site-map-links {
+  margin: 8px 0 0;
+  gap: 4px 32px;
+}
+
+.dads-site-map a {
+  padding-block: 6px;
+}
+
+:is(a, button, input, select, textarea, summary):focus-visible {
+  outline: 4px solid var(--color-neutral-black);
+  outline-offset: 2px;
+  box-shadow: 0 0 0 2px var(--color-primitive-yellow-300);
+}
+
+@media (forced-colors: active) {
+  :is(a, button, input, select, textarea, summary):focus-visible {
+    outline-color: Highlight;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .dads-link {
+    transition: color 160ms ease-out, text-decoration-thickness 160ms ease-out;
+  }
+
+  :is(.dads-button, .feature-link, .publication, .audience-links a) {
+    transition: background-color 160ms ease-out, border-color 160ms ease-out, transform 160ms ease-out;
+  }
+
+  @media (hover: hover) {
+    :is(.feature-link, .publication, .audience-links a):hover {
+      background-color: var(--color-key-50);
+    }
+
+    :is(.feature-link, .publication):hover {
+      transform: translateY(-2px);
+    }
+  }
+
+  .dads-button:active {
+    transform: translateY(1px);
+  }
+
+  details[open] > :not(summary) {
+    animation: dads-details-in 200ms ease-out;
+  }
+}
+
+@keyframes dads-details-in {
+  from { opacity: .78; }
+  to { opacity: 1; }
+}
+
+@media (max-width: 760px) {
+  .welcome-layout {
+    grid-template-columns: 1fr;
+  }
+
+  header nav {
+    column-gap: 8px;
+  }
+}
