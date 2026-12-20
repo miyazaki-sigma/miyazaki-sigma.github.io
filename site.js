@@ -127,17 +127,6 @@ if (useDads) {
   }
 }
 
-if (useDads || useReview) {
-  for (const link of document.querySelectorAll('a[href]')) {
-    const url = new URL(link.href);
-    if (url.origin === location.origin && url.pathname.endsWith('.html')) {
-      if (useDads) url.searchParams.set('design', 'dads');
-      if (useReview) url.searchParams.set('review', '1');
-      link.href = url.href;
-    }
-  }
-}
-
 if (useReview) {
   const stylesheet = document.createElement('link');
   stylesheet.rel = 'stylesheet';
