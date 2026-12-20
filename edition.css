@@ -203,3 +203,15 @@ footer a:hover{color:#fff}
 .newsletter-sequence .visual-entry{display:grid;grid-template-columns:42% minmax(0,1fr);align-items:center;min-height:150px}
 .newsletter-sequence .visual-entry img{height:auto;min-height:0;aspect-ratio:4/3;object-fit:contain}
 .newsletter-sequence>.directory-card{min-height:150px;box-sizing:border-box}
+
+/* Shared LINE invitation above the footer */
+.line-invite{display:flex;align-items:center;justify-content:center;gap:clamp(2rem,6vw,6rem);padding:2.5rem 6%;background:#eff8f3;color:#183e35;border-top:1px solid #c7dfd4}
+.line-invite h2#line-title{font-size:1.45rem;line-height:1.5;margin:0;padding:0;border:0;color:inherit}
+.line-invite p{max-width:32em;margin:.65rem 0 1.15rem;line-height:1.85}
+body .line-invite a[href]{display:inline-block;padding:.85rem 1.5rem;border-radius:.5rem;background:#00783e;color:white;font-weight:700;line-height:1.5;text-decoration:none;text-align:center}
+body .line-invite a[href]:hover{background:#005c32;text-decoration:underline}
+.line-invite small{display:block;font-size:.94rem;margin-top:.55rem}
+.line-invite figure{margin:0;text-align:center;flex:none}
+.line-invite figure img{display:block;margin:auto;padding:10px;background:white;box-sizing:content-box}
+.line-invite figcaption{font-size:.875rem;margin-top:.45rem}
+@media(max-width:767px){.line-invite{display:block;text-align:center;padding:2rem 6%}.line-invite p{text-align:left;margin-inline:auto}.line-invite figure{display:none}.line-invite h2#line-title{font-size:1.25rem}}
